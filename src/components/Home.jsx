@@ -46,14 +46,14 @@ function InstagramIcon() {
 }
 
 const socials = [
-  { label: "LinkedIn", href: "https://www.linkedin.com", Icon: LinkedInIcon },
-  { label: "GitHub", href: "https://github.com", Icon: GitHubIcon },
+  { label: "LinkedIn", href: "www.linkedin.com/in/abarna-vijay", Icon: LinkedInIcon },
+  { label: "GitHub", href: "https://github.com/Abarnavijayakumar", Icon: GitHubIcon },
   {
     label: "Instagram",
     href: "https://www.instagram.com",
     Icon: InstagramIcon,
   },
-  { label: "Email", href: "mailto:abarna@example.com", Icon: Mail },
+  { label: "Email", href: "mailto:abarnavijay28@gmail.com", Icon: Mail },
 ];
 
 const statCards = [
